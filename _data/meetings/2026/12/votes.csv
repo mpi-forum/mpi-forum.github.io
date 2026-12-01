@@ -5,3 +5,5 @@ issue_number,pr_number,topic,type,yes,no,abstain,missed
 816,1149,"ULFM: fault model is not completely defined",1st
 1119,1148,"Fault Tolerance: Failure Agreement",no-no
 1119,1148,"Fault Tolerance: Failure Agreement",1st
+59,1131,"Notified one-sided communication",no-no
+59,1131,"Notified one-sided communication",2nd
