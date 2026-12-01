@@ -49,3 +49,7 @@ plenaries:
       pr_number: 1147
       presenter: Marc-Andre
       done: 0
+    - type: Plenary
+      title: "Accelerator WG: Progress on the queue proposal"
+      presenter: Patrick
+      done: 0
