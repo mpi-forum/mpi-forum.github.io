@@ -15,17 +15,17 @@ import keyring
 # If modifying these scopes, delete the file token.pickle.
 SCOPES = ["https://www.googleapis.com/auth/forms.body", "https://www.googleapis.com/auth/gmail.send"]
 
-prev_attendance_file_2 = "/Users/wbland/mpi/mpi-forum.github.io/_data/meetings/2026/03/attendance.csv"
-prev_attendance_file_1 = "/Users/wbland/mpi/mpi-forum.github.io/_data/meetings/2026/06/attendance.csv"
-curr_attendance_file   = "/Users/wbland/mpi/mpi-forum.github.io/_data/meetings/2026/10/attendance.csv"
-curr_registration_file = "/Users/wbland/mpi/meeting-details/2026-10-oct/2026-10-05-registration.csv"
+prev_attendance_file_2 = "/Users/wbland/mpi/mpi-forum.github.io/_data/meetings/2026/06/attendance.csv"
+prev_attendance_file_1 = "/Users/wbland/mpi/mpi-forum.github.io/_data/meetings/2026/10/attendance.csv"
+curr_attendance_file   = "/Users/wbland/mpi/mpi-forum.github.io/_data/meetings/2026/12/attendance.csv"
+curr_registration_file = "/Users/wbland/mpi/meeting-details/2026-12-dec/2026-12-14-registration.csv"
 transition_orgs_file   = "/Users/wbland/mpi/mpi-forum.github.io/_data/orgs.csv"
 # Make sure to use a pre-filled link here so it gets email out correctly
-voting_link = "https://docs.google.com/forms/d/e/1FAIpQLScERPe62yiooGUtwe7AlSEkgXYOxDmfB5djbxNc7fWChq9Mdw/viewform?usp=pp_url&entry.1380810714={name}&entry.1057717553={org}"
+voting_link = "https://docs.google.com/forms/d/e/1FAIpQLSdJ5cHabPqOKa6DKbXipFZLTuq2arpfvTeLZWlarDCJdRfOag/viewform?usp=pp_url&entry.315890189={name}&entry.1396440596={org}"
 
-vote_name = "October 2026 Day 1"
-closing_time = "09:00am on October 6, 2026"
-time_zone = "Central European Summer Time (UTC + 2)"
+vote_name = "December 2026 Day 1"
+closing_time = "09:00am on December 15, 2026"
+time_zone = "Central Standard Time (UTC - 6)"
 subject_string = vote_name + " Voting Link"
 
 dry_run = 1
