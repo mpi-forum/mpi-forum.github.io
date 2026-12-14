@@ -19,9 +19,9 @@ def check_empty(val):
     return val == None or val == "" or int(val) == 0
 
 def main():
-    attendance_file="/Users/wbland/mpi/meeting-details/2026-10-oct/2026-10-05-registration.csv"
-    ballot_file="../_data/meetings/2026/10/votes.csv"
-    votes_file="/Users/wbland/Downloads/2026-10 Vote Day 1 (Responses) - Form Responses 1.csv"
+    attendance_file="/Users/wbland/mpi/meeting-details/2026-12-dec/2026-12-14-registration.csv"
+    ballot_file="../_data/meetings/2026/12/votes.csv"
+    votes_file="/Users/wbland/Downloads/2026-12 Vote Day 1 (Responses) - Form Responses 1.csv"
     prev_votes_file="../_data/meetings/2026/10/votes.csv"
     prev_ballots_file="../_data/meetings/2026/10/ballot.csv"
     if not os.path.isfile(prev_votes_file):
