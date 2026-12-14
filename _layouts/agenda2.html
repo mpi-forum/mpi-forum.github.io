@@ -187,8 +187,12 @@ layout: default
          {% endif %}
          {% if no_no_votes.size > 0 %}
          <h3>No "No Votes"</h3>
+            {% assign no_no_has_link = false %}
+            {% for item in no_no_votes %}
+              {% if item.link.size > 0 %}{% assign no_no_has_link = true %}{% endif %}
+            {% endfor %}
             <table>
-            <tr><th>Issue #</th><th>PR #</th><th>Topic</th></tr>
+            <tr><th>Issue #</th><th>PR #</th><th>Topic</th>{% if no_no_has_link %}<th>Link</th>{% endif %}</tr>
              {% for item in no_no_votes %}
              <tr>
                 {% if item.issue_number.size > 0 %}
@@ -199,6 +203,9 @@ layout: default
                    <td></td>
                 {% endif %}
                 <td>{{item.topic}}</td>
+                {% if no_no_has_link %}
+                <td>{% if item.link.size > 0 %}<a href="{{item.link}}">Link</a>{% endif %}</td>
+                {% endif %}
                </tr>
             {% endfor %}
             </table>

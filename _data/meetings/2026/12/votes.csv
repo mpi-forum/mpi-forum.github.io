@@ -1,7 +1,7 @@
-issue_number,pr_number,topic,type,yes,no,abstain,missed
-816,1149,"ULFM: fault model is not completely defined",no-no
-1119,1148,"Fault Tolerance: Failure Agreement",no-no
-59,1131,"RMA Notification",no-no
+issue_number,pr_number,topic,type,yes,no,abstain,missed,link
+816,1149,"ULFM: fault model is not completely defined",no-no,,,,,https://github.com/mpi-forum/mpi-standard/pull/1149/changes/9eeafc33378064cfd24b5b967ee211ed73b20d4e..29d5da5c904184b946d94b1a7e2fc30d7f8f64ba
+1119,1148,"Fault Tolerance: Failure Agreement",no-no,,,,,https://github.com/mpi-forum/mpi-standard/pull/1148/changes/d7a8d86d01bd9c5cd43f3288b7dc29b1b6863771..5617dd3bab9d7acdc19e43efc51d89b3faf1882c
+59,1131,"RMA Notification",no-no,,,,,https://github.com/mpi-forum/mpi-standard/pull/1131/changes/fbfb3c21aad223e8f9276b0d9af65cf7570cc7aa..ee9c63225e6990e624a1ccfd27e39ee3d5e1cd11
 814,968,"Be clear about when MPI_ERROR is set, from the start",1st
 816,1149,"ULFM: fault model is not completely defined",1st
 1119,1148,"Fault Tolerance: Failure Agreement",1st

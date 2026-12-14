@@ -88,7 +88,8 @@ def main():
                 "yes" : 0,
                 "no" : 0,
                 "abstain" : 0,
-                "missed" : 0};
+                "missed" : 0,
+                "link" : ballot.get('link') or ""};
 
     header = ballots;
     header.insert(0, "org");
@@ -162,7 +163,7 @@ def main():
     print("Writing votes.csv...");
 
     with open('votes.csv', 'w', newline='') as csvfile:
-        writer = csv.DictWriter(csvfile, ['issue_number', 'pr_number', 'topic', 'type', 'yes', 'no', 'abstain', 'missed'],
+        writer = csv.DictWriter(csvfile, ['issue_number', 'pr_number', 'topic', 'type', 'yes', 'no', 'abstain', 'missed', 'link'],
                 quoting = csv.QUOTE_ALL);
 
         writer.writeheader()

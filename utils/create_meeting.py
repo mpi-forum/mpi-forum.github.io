@@ -127,7 +127,7 @@ file.write('org,"Vote 1"\n')
 file.close()
 
 file = open('../_data/meetings/' + start_year + '/' + start_month + '/votes.csv', 'w')
-file.write('issue_number,pr_number,topic,type,yes,no,abstain,missed\n')
+file.write('issue_number,pr_number,topic,type,yes,no,abstain,missed,link\n')
 file.close()
 
 print("This doesn't add links to the main meetings page.")
