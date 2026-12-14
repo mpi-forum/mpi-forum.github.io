@@ -1,29 +1,45 @@
 schedule:
     - day: Monday, December 14
     - start: 2026-12-14T09:00
-      end: 2026-12-14T13:00
+      end: 2026-12-14T12:30
       title: "Plenaries, see below"
+
+    - start: 2026-12-14T12:30
+      end: 2026-12-14T13:00
+      title: "Voting Block (Open until 9am CST next day)"
 
     - endday: done
 
     - day: Tuesday, December 15
     - start: 2026-12-15T09:00
-      end: 2026-12-15T13:00
+      end: 2026-12-15T12:30
       title: "Plenaries, see below"
+
+    - start: 2026-12-15T12:30
+      end: 2026-12-15T13:00
+      title: "Voting Block (Open until 9am CST next day)"
 
     - endday: done
 
     - day: Wednesday, December 16
     - start: 2026-12-16T09:00
-      end: 2026-12-16T13:00
+      end: 2026-12-16T12:30
       title: "Plenaries, see below"
+
+    - start: 2026-12-16T12:30
+      end: 2026-12-16T13:00
+      title: "Voting Block (Open until 9am CST next day)"
 
     - endday: done
 
     - day: Thursday, December 17
     - start: 2026-12-17T09:00
-      end: 2026-12-17T13:00
+      end: 2026-12-17T12:30
       title: "Plenaries, see below"
+
+    - start: 2026-12-17T12:30
+      end: 2026-12-17T13:00
+      title: "Voting Block (Open until 9am CST next day)"
 
     - endday: done
 
