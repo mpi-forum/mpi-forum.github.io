@@ -58,7 +58,7 @@ plenaries:
       issue_number: 1116
       pr_number: 1150
       presenter: Sonja
-      done: 0
+      done: 1
     - type: Reading
       title: "Add new variant of MPI_Pcontrol that allows Fortran to pass more than just an integer value"
       issue_number: 1122
