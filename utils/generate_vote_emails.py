@@ -21,10 +21,10 @@ curr_attendance_file   = "/Users/wbland/mpi/mpi-forum.github.io/_data/meetings/2
 curr_registration_file = "/Users/wbland/mpi/meeting-details/2026-12-dec/2026-12-14-registration.csv"
 transition_orgs_file   = "/Users/wbland/mpi/mpi-forum.github.io/_data/orgs.csv"
 # Make sure to use a pre-filled link here so it gets email out correctly
-voting_link = "https://docs.google.com/forms/d/e/1FAIpQLSfirX3ruwkjZB-hcALxFUhvNBQ7C1YlHHbNBjG-og9ygRttXQ/viewform?usp=pp_url&entry.1046780596={name}&entry.1610507471={org}"
+voting_link = "https://docs.google.com/forms/d/e/1FAIpQLSdJ5cHabPqOKa6DKbXipFZLTuq2arpfvTeLZWlarDCJdRfOag/viewform?usp=pp_url&entry.315890189={name}&entry.1396440596={org}"
 
-vote_name = "December 2026 Day 2"
-closing_time = "09:00am on December 16, 2026"
+vote_name = "December 2026 Day 1"
+closing_time = "09:00am on December 15, 2026"
 time_zone = "Central Standard Time (UTC - 6)"
 subject_string = vote_name + " Voting Link"
 
