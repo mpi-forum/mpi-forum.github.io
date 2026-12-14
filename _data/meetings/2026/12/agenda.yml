@@ -73,3 +73,24 @@ plenaries:
       title: "Future meeting plans"
       presenter: Martin
       done: 0
+    - type: No-No Reading
+      title: "ULFM: fault model is not completely defined"
+      issue_number: 816
+      pr_number: 1149
+      presenter: Matthew
+      done: 0
+      link: "https://github.com/mpi-forum/mpi-standard/pull/1149/changes/048df391a02c92efe464b9798ba9e11a9378238b..29d5da5c904184b946d94b1a7e2fc30d7f8f64ba"
+    - type: No-No Reading
+      title: "Fault Tolerance: Failure Agreement"
+      issue_number: 1119
+      pr_number: 1148
+      presenter: Joseph
+      done: 0
+      link: "https://github.com/mpi-forum/mpi-standard/pull/1148/changes/d7a8d86d01bd9c5cd43f3288b7dc29b1b6863771..5617dd3bab9d7acdc19e43efc51d89b3faf1882c"
+    - type: No-No Reading
+      title: "RMA Notification"
+      issue_number: 59
+      pr_number: 1131
+      presenter: Joseph
+      done: 0
+      link: "https://github.com/mpi-forum/mpi-standard/pull/1131/changes/fbfb3c21aad223e8f9276b0d9af65cf7570cc7aa..ee9c63225e6990e624a1ccfd27e39ee3d5e1cd11"
