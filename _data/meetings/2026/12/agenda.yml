@@ -69,3 +69,7 @@ plenaries:
       title: "Accelerator WG: Progress on the queue proposal"
       presenter: Patrick
       done: 0
+    - type: Plenary
+      title: "Future meeting plans"
+      presenter: Martin
+      done: 0
