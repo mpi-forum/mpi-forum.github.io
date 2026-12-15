@@ -3,6 +3,7 @@ schedule:
     - start: 2026-12-14T09:00
       end: 2026-12-14T12:30
       title: "Plenaries, see below"
+      recording_url: "https://youtu.be/jfUTWIXkw7E"
 
     - start: 2026-12-14T12:30
       end: 2026-12-14T13:00
