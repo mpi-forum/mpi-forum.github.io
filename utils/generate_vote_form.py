@@ -123,7 +123,7 @@ def main():
             "updateFormInfo": {
                 "info": {
                     "title": "MPI Forum " + calendar.month_name[int(month)] + " " + year + " MPI Forum Voting Day " + day,
-                    "description": "As ballots in the MPI Forum have never been secret, the individual ballots cast here will also be made public on the website (https://www.mpi-forum.org/meetings/" + year + "/" + month + "/votes) after voting has concluded.",
+                    "description": "As ballots in the MPI Forum have never been secret, the individual ballots cast here will also be made public on the website (https://www.mpi-forum.org/meetings/" + year + "/" + month + "/votes) after voting has concluded. Optional comments on each proposal are shared with the proposal authors and are not posted on the website.",
                 },
                 "updateMask": "*",
             },
@@ -176,6 +176,28 @@ def main():
                                                                    "type": "RADIO",
                                                                    "options": [ { "value": "Yes" }, { "value": "No" }, { "value": "Abstain" } ]
                                                                    } } }
+                            },
+                            "location": {
+                                "index": item_counter
+                            }
+                        },
+                    }]
+                }
+                item_counter = item_counter + 1
+                result = form_service.forms().batchUpdate(
+                    formId=createResult["formId"], body=update).execute()
+                print(result)
+
+                # Optional comments field directly after each vote.
+                # Comments are gathered for the proposal authors and
+                # are not posted on the website.
+                update = {
+                    "requests": [{
+                        "createItem": {
+                            "item": {
+                                "title": "#" + vote['issue_number'] + " - Comments",
+                                "questionItem": { "question": { "required": False,
+                                                               "textQuestion": { "paragraph": True } } }
                             },
                             "location": {
                                 "index": item_counter
